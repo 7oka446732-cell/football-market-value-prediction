@@ -1,0 +1,9 @@
+Feature,Used,Availability
+age,True,Derivable from date of birth and prediction date
+year,True,Known at prediction time
+month,True,Known at prediction time
+height_in_cm,True,Current profile value; historical availability unverified
+position,True,Current profile value; historical availability unverified
+sub_position,True,Current profile value; historical availability unverified
+foot,True,Current profile value; historical availability unverified
+previous_market_value,False,Excluded to simulate cold-start prediction

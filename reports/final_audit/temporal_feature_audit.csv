@@ -1,0 +1,17 @@
+Feature,Used_In_Model,Temporal_Review
+age,True,Calculated using valuation date and date of birth
+year,True,Known calendar information
+month,True,Known calendar information
+previous_market_value,True,Derived from previous valuations
+previous_value_change_pct,True,Derived from previous valuations
+days_since_previous_valuation,True,Derived from previous valuations
+player_id,False,Target or identifier
+date,False,Excluded from model predictors
+market_value_in_eur,False,Target or identifier
+target_log,False,Target or identifier
+current_club_id,False,Excluded from model predictors
+player_club_domestic_competition_id,False,Excluded from model predictors
+position,False,Excluded from model predictors
+sub_position,False,Excluded from model predictors
+foot,False,Excluded from model predictors
+height_in_cm,False,Excluded from model predictors
